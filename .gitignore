@@ -1,0 +1,27 @@
+# Build directories
+build-debug/
+build-release/
+
+# CMake cache & generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+
+# Test executables (may be regenerated)
+fft_image_cimg
+test_fft
+test_masks
+test_filtering
+test_fftshift_odd
+
+# Benchmark outputs (retain structure but ignore generated images)
+benchmarks/week7/*.png
+
+# Editor / OS noise
+*.swp
+*.DS_Store
+
+.idea/
+
